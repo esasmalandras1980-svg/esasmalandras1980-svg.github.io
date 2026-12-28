@@ -10,17 +10,17 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://esasmalandras.com/">
 <meta property="og:image" content="https://esasmalandras.com/assets/logo.png">
-<meta name="theme-color" content="#1c1a1d">
+<meta name="theme-color" content="#7a1f3d">
 <link rel="canonical" href="https://esasmalandras.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Special+Elite&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#1c1a1d;--bg2:#27232a;--cream:#f4ecd8;--ink:#201c1f;--pink:#e8457f;--pinkd:#c4145a;--gold:#f2a71b;--teal:#12b5ad;--tealD:#0b8a85}
+:root{--bg:#fbf3e4;--burg:#7a1f3d;--burgD:#4d1226;--cream:#fffaf0;--ink:#3a1020;--pink:#e8457f;--pinkd:#c4145a;--gold:#f2a71b;--teal:#12b5ad;--tealD:#0b7d78}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;color:var(--cream);font:18px/1.65 "Alegreya Sans","Trebuchet MS",sans-serif;
- background:radial-gradient(ellipse at 20% 0,#3a2e3d 0,transparent 55%),radial-gradient(ellipse at 90% 100%,#2c2a1d 0,transparent 50%),var(--bg);min-height:100vh}
-a{color:var(--gold)}
+body{margin:0;color:var(--ink);font:18px/1.65 "Alegreya Sans","Trebuchet MS",sans-serif;
+ background:radial-gradient(rgba(122,31,61,.07) 1.2px,transparent 1.3px) 0 0/26px 26px,radial-gradient(ellipse at 15% 0,#fde3d6 0,transparent 55%),radial-gradient(ellipse at 95% 90%,#d9f1ee 0,transparent 50%),var(--bg);min-height:100vh}
+a{color:var(--tealD)}
 .slab{font-family:"Alfa Slab One",Rockwell,"Rockwell Extra Bold",Georgia,serif;font-weight:400}
 .mono{font-family:"Special Elite","Courier New",monospace;letter-spacing:.08em;text-transform:uppercase}
 .layout{max-width:1060px;margin:0 auto;padding:28px 22px 60px;display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
@@ -34,22 +34,22 @@ a{color:var(--gold)}
 .frame .fallback{display:none;padding:22px;color:var(--gold);font-family:"Alfa Slab One",Georgia,serif;font-size:1.6rem;line-height:1.1}
 .frame .fallback small{display:block;margin-top:10px;font:13px "Special Elite",monospace;letter-spacing:.12em;color:var(--cream)}
 .polaroid h2{margin:10px 0 0;font-size:1.5rem;letter-spacing:.04em}
-.kicker{color:var(--gold);font-size:.95rem;margin:0 0 12px}
-.hero h1{margin:0;font-size:clamp(2.4rem,7vw,3.4rem);line-height:1.02;color:var(--cream);text-shadow:4px 4px 0 var(--pink)}
+.kicker{color:var(--burg);font-size:.95rem;margin:0 0 12px}
+.hero h1{margin:0;font-size:clamp(2.4rem,7vw,3.4rem);line-height:1.02;color:var(--burg);text-shadow:4px 4px 0 var(--pink)}
 .socials{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 14px}
-.socials a{color:var(--cream);text-decoration:none;border:2px solid var(--cream);border-radius:999px;padding:3px 16px;font-weight:700}
-.socials a:hover,.socials a:focus-visible{background:var(--cream);color:var(--ink)}
-#lang{background:none;border:2px solid var(--gold);color:var(--gold);font:700 1rem "Alegreya Sans",sans-serif;padding:4px 16px;border-radius:3px;cursor:pointer}
+.socials a{color:var(--burg);background:var(--cream);text-decoration:none;border:2px solid var(--burg);border-radius:999px;padding:3px 16px;font-weight:700}
+.socials a:hover,.socials a:focus-visible{background:var(--burg);color:var(--cream)}
+#lang{background:none;border:2px solid var(--tealD);color:var(--tealD);font:700 1rem "Alegreya Sans",sans-serif;padding:4px 16px;border-radius:3px;cursor:pointer}
 /* panels */
 main{display:grid;gap:34px;min-width:0}
 .panel{position:relative;border-radius:6px;padding:26px 24px 28px;color:var(--ink);box-shadow:8px 8px 0 var(--gold);border:2px solid var(--ink)}
 .panel.teal{background:var(--teal);background-image:radial-gradient(rgba(255,255,255,.28) 1.4px,transparent 1.5px);background-size:22px 22px}
 .panel.cream{background:var(--cream);box-shadow:8px 8px 0 var(--teal)}
 .panel.pink{background:var(--pink);box-shadow:8px 8px 0 var(--gold)}
-.panel.dark{background:var(--bg2);color:var(--cream);box-shadow:8px 8px 0 var(--pink);border-color:var(--cream)}
+.panel.dark{background:var(--burg);color:var(--cream);box-shadow:8px 8px 0 var(--teal);border-color:var(--burgD)}
 .head{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:16px}
-.tag{background:var(--pink);color:#fff;border:2px solid var(--ink);padding:1px 12px;font-size:.85rem}
-.panel.pink .tag{background:var(--ink)}
+.tag{background:var(--pink);color:#fff;border:2px solid var(--burgD);padding:1px 12px;font-size:.85rem}
+.panel.pink .tag{background:var(--burg)}
 .head h2{margin:0;font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.05}
 .panel p{margin:0 0 14px}
 .cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:6px 0 10px}
@@ -57,19 +57,24 @@ main{display:grid;gap:34px;min-width:0}
 .panel.cream .card{background:#fff}
 .card h3{margin:0 0 4px;font-size:1.15rem;line-height:1.2}
 .card p{margin:0 0 8px;font-size:1rem}
-.price{display:inline-block;background:var(--ink);color:var(--gold);padding:0 10px;font-size:.9rem}
-.btn{display:inline-block;background:var(--ink);color:var(--gold);text-decoration:none;font-family:"Alfa Slab One",Georgia,serif;letter-spacing:.04em;text-transform:uppercase;padding:11px 22px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--pink);margin:6px 10px 6px 0;font-size:.95rem}
+.price{display:inline-block;background:var(--burg);color:#ffe9a8;padding:0 10px;font-size:.9rem}
+.btn{display:inline-block;background:var(--burg);color:#ffe9a8;text-decoration:none;font-family:"Alfa Slab One",Georgia,serif;letter-spacing:.04em;text-transform:uppercase;padding:11px 22px;border:2px solid var(--burgD);box-shadow:4px 4px 0 var(--gold);margin:6px 10px 6px 0;font-size:.95rem}
 .btn:hover,.btn:focus-visible{transform:translate(-1px,-1px)}
-.panel.dark .btn{background:var(--gold);color:var(--ink);border-color:var(--gold)}
-.panel a:not(.btn){color:inherit;font-weight:700}
-footer{max-width:1060px;margin:0 auto;padding:0 22px 56px;color:#cdbfa8;font-size:.95rem}
-footer a{color:var(--gold)}
+.panel.dark .btn{background:var(--gold);color:var(--burgD);border-color:var(--gold)}
+.panel a:not(.btn){color:inherit;font-weight:700}.panel.dark a:not(.btn){color:var(--gold)}
+footer{max-width:1060px;margin:0 auto;padding:30px 22px 56px;color:var(--burg);font-size:.95rem}
+footer a{color:var(--tealD)}
+.talavera{height:34px;margin:0 auto;max-width:1016px;background:
+ url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'><rect width='34' height='34' fill='%23fffaf0'/><path d='M17 3l5 9 9 5-9 5-5 9-5-9-9-5 9-5z' fill='%2312b5ad'/><path d='M17 9l3 5 5 3-5 3-3 5-3-5-5-3 5-3z' fill='%23fffaf0'/><circle cx='17' cy='17' r='2.4' fill='%23e8457f'/><circle cx='3' cy='3' r='2' fill='%237a1f3d'/><circle cx='31' cy='3' r='2' fill='%237a1f3d'/><circle cx='3' cy='31' r='2' fill='%237a1f3d'/><circle cx='31' cy='31' r='2' fill='%237a1f3d'/></svg>") 0 0/34px 34px repeat-x;border-top:3px solid var(--burg);border-bottom:3px solid var(--burg)}
+.serape{height:26px;background:repeating-linear-gradient(90deg,var(--pink) 0 40px,var(--gold) 40px 56px,var(--teal) 56px 96px,var(--burg) 96px 112px,var(--cream) 112px 120px)}
+.bunting{display:block;width:100%;height:46px}
 footer small{display:block;margin-top:8px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
 </style>
 </head>
 <body>
+<svg class="bunting" viewBox="0 0 600 46" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="4" x2="600" y2="4" stroke="#7a1f3d" stroke-width="1.5"/><g id="flags"></g></svg>
 <div class="layout">
  <header class="hero">
   <div class="polaroid">
@@ -129,14 +134,17 @@ footer small{display:block;margin-top:8px}
  </main>
 </div>
 
+<div class="talavera" aria-hidden="true"></div>
 <footer>
  <p><span data-en="Questions or custom orders? Write to us:">¿Preguntas o pedidos personalizados? Escríbenos:</span> <a href="mailto:adelitavillastudio@esasmalandras.com">adelitavillastudio@esasmalandras.com</a></p>
  <small class="mono">Hecho a mano ✺ con cariño</small>
  <small data-en="Some artwork is made with the help of digital tools and is always reviewed by hand.">Parte de las ilustraciones se hace con ayuda de herramientas digitales y siempre se revisa a mano.</small>
  <small>Pincel: <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/support.html">Support</a></small>
 </footer>
+<div class="serape" aria-hidden="true"></div>
 <script>
 (function(){
+ var g=document.getElementById('flags'),cl=['#e8457f','#f2a71b','#12b5ad','#7a1f3d'];for(var i=0;i<20;i++){var x=i*30;g.insertAdjacentHTML('beforeend','<path d="M'+(x+2)+' 4h26v26l-3-4-3 4-3-4-3 4-3-4-3 4-3-4-3 4-2-4z" fill="'+cl[i%4]+'"/><circle cx="'+(x+15)+'" cy="14" r="3" fill="#fbf3e4"/>');}
  var b=document.getElementById('lang'),els=[].slice.call(document.querySelectorAll('[data-en]'));
  els.forEach(function(e){e.dataset.es=e.innerHTML});
  b.onclick=function(){var l=document.documentElement.lang==='es'?'en':'es';document.documentElement.lang=l;els.forEach(function(e){e.innerHTML=e.dataset[l]||e.innerHTML});b.textContent=l==='es'?'English':'Español'};
