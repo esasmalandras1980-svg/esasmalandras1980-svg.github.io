@@ -68,6 +68,8 @@ main{display:grid;gap:34px;min-width:0}
 .shelf figcaption{font-size:.82rem;margin-top:8px;line-height:1.25;text-align:center}
 .panel.pink .shelf img{box-shadow:5px 5px 0 var(--gold)}
 .panel.teal .shelf img{box-shadow:5px 5px 0 var(--burg)}
+.shelf.covers{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:600px){.shelf.covers{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .shelf.four{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:600px){.shelf.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .shelf.posters img{background:#fff;aspect-ratio:2/3;object-fit:contain}
@@ -111,49 +113,42 @@ footer small{display:block;margin-top:8px}
    <div class="head"><span class="tag mono" data-en="Series">Series</span><h2 class="slab" data-en="Two series">Dos series</h2></div>
    <h3 class="slab" style="margin:6px 0 2px;font-size:1.2rem">Revolución Mexicana y Steampunk</h3>
    <p data-en="Trains, printing presses, revolutionaries and steam: paper packs, coloring books and a journal. 7 volumes." style="margin-bottom:6px">Trenes, imprentas, revolucionarias y vapor: paquetes de papel, libros para colorear y un diario. 7 volúmenes.</p>
-   <div class="shelf">
-    <figure><img src="assets/revolucion-v1.jpg" alt="Portada Mexican Revolution &amp; Steampunk Ephemera Vol. 1" loading="lazy"><figcaption class="mono">Vol. 1</figcaption></figure>
-    <figure><img src="assets/revolucion-v4.jpg" alt="Portada Mexican Revolution &amp; Steampunk Ephemera Vol. 4" loading="lazy"><figcaption class="mono">Vol. 4</figcaption></figure>
-    <figure><img src="assets/diario-v7.jpg" alt="Portada Mexican Revolution &amp; Steampunk Journal Vol. 7, Road to Puebla" loading="lazy"><figcaption class="mono" data-en="Journal · Vol. 7">Diario · Vol. 7</figcaption></figure>
-   </div>
+   <div class="shelf covers"><figure><img src="assets/revolucion-v1.jpg" alt="Portada Ephemera Vol. 1" loading="lazy"><figcaption class="mono">Ephemera Vol. 1</figcaption></figure><figure><img src="assets/revolucion-v2.jpg" alt="Portada Ephemera Vol. 2" loading="lazy"><figcaption class="mono">Ephemera Vol. 2</figcaption></figure><figure><img src="assets/revolucion-v3.jpg" alt="Portada Ephemera Vol. 3" loading="lazy"><figcaption class="mono">Ephemera Vol. 3</figcaption></figure><figure><img src="assets/revolucion-v4.jpg" alt="Portada Ephemera Vol. 4" loading="lazy"><figcaption class="mono">Ephemera Vol. 4</figcaption></figure><figure><img src="assets/revolucion-v5.jpg" alt="Portada Coloring Book Vol. 5" loading="lazy"><figcaption class="mono">Coloring Book Vol. 5</figcaption></figure><figure><img src="assets/revolucion-v6.jpg" alt="Portada Coloring Book Vol. 6" loading="lazy"><figcaption class="mono">Coloring Book Vol. 6</figcaption></figure><figure><img src="assets/diario-v7.jpg" alt="Portada Journal Vol. 7, Road to Puebla" loading="lazy"><figcaption class="mono">Journal Vol. 7</figcaption></figure></div>
    <span class="price mono" data-en="from $5.99">desde $5.99</span>
    <h3 class="slab" style="margin:22px 0 2px;font-size:1.2rem">Lucha Libre · Old School</h3>
    <p data-en="Masks, rings and posters in vintage style: paper packs and coloring books. 6 volumes." style="margin-bottom:6px">Máscaras, rings y carteles al estilo vintage: paquetes de papel y libros para colorear. 6 volúmenes.</p>
-   <div class="shelf">
-    <figure><img src="assets/lucha-papel-v1.jpg" alt="Portada Old School Lucha Libre Paper Pack Vol. 1" loading="lazy"><figcaption class="mono" data-en="Paper Pack · Vol. 1">Paquete de papel · Vol. 1</figcaption></figure>
-    <figure><img src="assets/lucha-papel-v3.jpg" alt="Portada Old School Lucha Libre Paper Pack Vol. 3" loading="lazy"><figcaption class="mono" data-en="Paper Pack · Vol. 3">Paquete de papel · Vol. 3</figcaption></figure>
-    <figure><img src="assets/lucha-color-v5.jpg" alt="Portada Old School Lucha Libre Coloring Book Vol. 5" loading="lazy"><figcaption class="mono" data-en="Coloring Book · Vol. 5">Para colorear · Vol. 5</figcaption></figure>
-   </div>
+   <div class="shelf covers"><figure><img src="assets/lucha-papel-v1.jpg" alt="Portada Paper Pack Vol. 1" loading="lazy"><figcaption class="mono">Paper Pack Vol. 1</figcaption></figure><figure><img src="assets/lucha-papel-v2.jpg" alt="Portada Paper Pack Vol. 2" loading="lazy"><figcaption class="mono">Paper Pack Vol. 2</figcaption></figure><figure><img src="assets/lucha-papel-v3.jpg" alt="Portada Paper Pack Vol. 3" loading="lazy"><figcaption class="mono">Paper Pack Vol. 3</figcaption></figure><figure><img src="assets/lucha-papel-v4.jpg" alt="Portada Paper Pack Vol. 4" loading="lazy"><figcaption class="mono">Paper Pack Vol. 4</figcaption></figure><figure><img src="assets/lucha-color-v5.jpg" alt="Portada Coloring Book Vol. 5" loading="lazy"><figcaption class="mono">Coloring Book Vol. 5</figcaption></figure><figure><img src="assets/lucha-color-v6.jpg" alt="Portada Coloring Book Vol. 6" loading="lazy"><figcaption class="mono">Coloring Book Vol. 6</figcaption></figure></div>
    <span class="price mono" data-en="from $7.99">desde $7.99</span>
-   <p style="margin:14px 0 0"><a class="btn" href="https://beacons.ai/adelitavilla" data-en="See every volume">Ver todos los volúmenes</a></p>
+   <p style="margin:14px 0 0"><a class="btn" href="https://beacons.ai/adelitavilla" data-en="Shop every volume">Comprar todos los volúmenes</a></p>
   </section>
 
   <section class="panel pink" id="diario">
    <div class="head"><span class="tag mono">Diario</span><h2 class="slab">Journal</h2></div>
    <p data-en="Vol. 7: “On the Road to Puebla”, a junk journal for travelling through the Revolution.">Vol. 7: «On the Road to Puebla», un diario para viajar por la Revolución.</p>
-   <div class="shelf four">
-    <figure><img src="assets/muestra-1.jpg" alt="Página de muestra: Zapatistas" loading="lazy"><figcaption class="mono" data-en="Sample page">Página de muestra</figcaption></figure>
-    <figure><img src="assets/muestra-2.jpg" alt="Página de muestra: etiquetas y bolsillos" loading="lazy"><figcaption class="mono" data-en="Sample page">Página de muestra</figcaption></figure>
-    <figure><img src="assets/muestra-3.jpg" alt="Página de muestra: retratos" loading="lazy"><figcaption class="mono" data-en="Sample page">Página de muestra</figcaption></figure>
-    <figure><img src="assets/muestra-4.jpg" alt="Página de muestra: etiquetas con retratos" loading="lazy"><figcaption class="mono" data-en="Sample page">Página de muestra</figcaption></figure>
-   </div>
-   <p class="mono" style="font-size:.8rem" data-en="Sample pages from Ephemera Vols. 1 and 2, low-resolution previews. The full sheets print at full size.">Páginas de muestra de Ephemera Vols. 1 y 2, en baja resolución. Las hojas completas se imprimen a tamaño completo.</p>
    <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the journal">Conseguir el diario</a>
   </section>
 
   <section class="panel teal" id="vistazo">
    <div class="head"><span class="tag mono" data-en="Sneak peek">Un vistazo</span><h2 class="slab" data-en="Inside the packs">Dentro de los paquetes</h2></div>
-   <p data-en="Journal pages and posters from Old School Lucha Libre and Mexican Revolution. Low-resolution previews.">Páginas de diario y carteles de Old School Lucha Libre y Revolución Mexicana. Vistas previas en baja resolución.</p>
+   <p data-en="Every paper pack sheet is double-sided: artwork on the front, a matching pattern on the back. Low-resolution previews." >Cada hoja de los paquetes de papel es de doble cara: arte al frente y un patrón a juego al reverso. Vistas previas en baja resolución.</p>
+   <h3 class="slab" style="margin:10px 0 2px;font-size:1.05rem">Revolución · Ephemera Vol. 1 y Vol. 2</h3>
    <div class="shelf four">
-    <figure><img src="assets/vista-spotlight.jpg" alt="Página de diario: Before the Spotlight" loading="lazy"><figcaption class="mono">Lucha Libre</figcaption></figure>
-    <figure><img src="assets/vista-legacy.jpg" alt="Página de diario: A Legacy in Motion" loading="lazy"><figcaption class="mono">Lucha Libre</figcaption></figure>
-    <figure><img src="assets/vista-estrella.jpg" alt="Cartel: Estrella del Ring" loading="lazy"><figcaption class="mono">Estrella del Ring</figcaption></figure>
-    <figure><img src="assets/vista-revolucion.jpg" alt="Página de diario: Revolución Mexicana" loading="lazy"><figcaption class="mono" data-en="Mexican Revolution">Revolución</figcaption></figure>
+    <figure><img src="assets/rev1-frente.jpg" alt="Ephemera Vol. 1, hoja de frente" loading="lazy"><figcaption class="mono" data-en="Vol. 1 · front">Vol. 1 · frente</figcaption></figure>
+    <figure><img src="assets/rev1-reverso.jpg" alt="Ephemera Vol. 1, hoja de reverso" loading="lazy"><figcaption class="mono" data-en="Vol. 1 · back">Vol. 1 · reverso</figcaption></figure>
+    <figure><img src="assets/rev2-frente.jpg" alt="Ephemera Vol. 2, hoja de frente" loading="lazy"><figcaption class="mono" data-en="Vol. 2 · front">Vol. 2 · frente</figcaption></figure>
+    <figure><img src="assets/rev2-reverso.jpg" alt="Ephemera Vol. 2, hoja de reverso" loading="lazy"><figcaption class="mono" data-en="Vol. 2 · back">Vol. 2 · reverso</figcaption></figure>
    </div>
-   <p style="margin-top:16px" data-en="From the coloring books:">De los libros para colorear:</p>
+   <h3 class="slab" style="margin:18px 0 2px;font-size:1.05rem">Lucha Libre · Old School</h3>
    <div class="shelf four">
-    <figure><img src="assets/color-lucha-ring.jpg" alt="Página para colorear: luchadores en el ring" loading="lazy" style="background:#fff"><figcaption class="mono" data-en="Coloring page">Para colorear</figcaption></figure>
-    <figure><img src="assets/color-lucha-spotlight.jpg" alt="Página para colorear: Before the Spotlight" loading="lazy" style="background:#fff"><figcaption class="mono" data-en="Coloring page">Para colorear</figcaption></figure>
+    <figure><img src="assets/vista-spotlight.jpg" alt="Página de diario: Before the Spotlight" loading="lazy"><figcaption class="mono">Paper Pack</figcaption></figure>
+    <figure><img src="assets/vista-legacy.jpg" alt="Página de diario: A Legacy in Motion" loading="lazy"><figcaption class="mono">Paper Pack</figcaption></figure>
+    <figure><img src="assets/vista-estrella.jpg" alt="Cartel: Estrella del Ring" loading="lazy"><figcaption class="mono">Paper Pack</figcaption></figure>
+    
+   </div>
+   <h3 class="slab" style="margin:18px 0 2px;font-size:1.05rem" data-en="Coloring pages">Páginas para colorear</h3>
+   <div class="shelf four">
+    <figure><img src="assets/color-lucha-ring.jpg" alt="Página para colorear: luchadores en el ring" loading="lazy" style="background:#fff"><figcaption class="mono">Lucha Libre</figcaption></figure>
+    <figure><img src="assets/color-lucha-spotlight.jpg" alt="Página para colorear: Before the Spotlight" loading="lazy" style="background:#fff"><figcaption class="mono">Lucha Libre</figcaption></figure>
    </div>
    <a class="btn" href="https://beacons.ai/adelitavilla" data-en="See the shop">Ver la tienda</a>
   </section>
