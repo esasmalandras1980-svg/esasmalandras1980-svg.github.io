@@ -3,105 +3,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adelita Villa Studio · Papel, color y herencia mexicana</title>
-<meta name="description" content="Papeles digitales, libros para colorear y diarios con herencia mexicana, steampunk y lucha libre. Hecho a mano con cariño.">
+<title>Adelita Villa Studio · For the Love of the Culture</title>
+<meta name="description" content="Efímera para diarios, libros para colorear y paquetes de papel con herencia mexicana, steampunk y lucha libre. Hecho a mano con cariño.">
 <meta property="og:title" content="Adelita Villa Studio">
-<meta property="og:description" content="Papeles digitales, libros para colorear y diarios con herencia mexicana, steampunk y lucha libre.">
+<meta property="og:description" content="Efímera, libros para colorear y paquetes de papel con herencia mexicana, steampunk y lucha libre.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://esasmalandras.com/">
-<meta name="theme-color" content="#c4145a">
+<meta property="og:image" content="https://esasmalandras.com/assets/logo.png">
+<meta name="theme-color" content="#1c1a1d">
 <link rel="canonical" href="https://esasmalandras.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Special+Elite&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#fbf6ec;--ink:#24234a;--pink:#c4145a;--marigold:#f2a71b;--teal:#0f6e6a;--soft:#f3e9d6}
+:root{--bg:#1c1a1d;--bg2:#27232a;--cream:#f4ecd8;--ink:#201c1f;--pink:#e8457f;--pinkd:#c4145a;--gold:#f2a71b;--teal:#12b5ad;--tealD:#0b8a85}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 "Alegreya Sans","Gill Sans","Trebuchet MS",sans-serif}
-h1,h2,h3{font-family:Alegreya,Georgia,"Times New Roman",serif;line-height:1.1;margin:0}
-.wrap{max-width:980px;margin:0 auto;padding:0 22px}
-.bunting{display:block;width:100%;height:46px;background:var(--paper)}
-header.hero{background:var(--pink);color:#fff;padding:18px 0 78px;
- -webkit-mask:radial-gradient(16px at 50% 100%,#0000 98%,#000) 50% 0/44px 100%;mask:radial-gradient(16px at 50% 100%,#0000 98%,#000) 50% 0/44px 100%}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700}
-.top a{color:#fff;text-decoration:none;margin-right:16px}
-.top a:last-of-type{margin-right:0}
-#lang{background:none;border:2px solid #fff;color:#fff;font:700 1rem "Alegreya Sans",sans-serif;padding:4px 14px;cursor:pointer;border-radius:3px}
-.hero h1{font-size:clamp(2.6rem,9vw,4.8rem);font-weight:800;margin:34px 0 12px}
-.hero p.lead{font-size:1.25rem;max-width:34ch;margin:0 0 22px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.tags li{border:2px solid rgba(255,255,255,.85);border-radius:999px;padding:2px 14px;font-weight:700;font-size:.95rem}
-section{padding:44px 0;border-bottom:3px dashed var(--marigold)}
-section h2{font-size:2rem;font-weight:800;margin-bottom:6px}
-.sub{margin:0 0 22px;color:#4a4870}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.card{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:20px;box-shadow:6px 6px 0 var(--marigold)}
-.card h3{font-size:1.35rem;margin-bottom:6px}
-.card p{margin:0 0 10px}
-.price{display:inline-block;background:var(--teal);color:#fff;font-weight:700;border-radius:3px;padding:1px 10px;font-size:.95rem}
-a{color:var(--teal);font-weight:700}
-a.go{display:inline-block;background:var(--ink);color:#fff;padding:11px 22px;text-decoration:none;border-radius:3px;margin:6px 10px 0 0}
-a.go.alt{background:var(--pink)}
-.apps .card{box-shadow:6px 6px 0 var(--teal)}
-.social{display:flex;flex-wrap:wrap;gap:14px}
-footer{padding:36px 0 56px;color:#4a4870}
-footer small{display:block;margin-top:10px}
-:focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:var(--cream);font:18px/1.65 "Alegreya Sans","Trebuchet MS",sans-serif;
+ background:radial-gradient(ellipse at 20% 0,#3a2e3d 0,transparent 55%),radial-gradient(ellipse at 90% 100%,#2c2a1d 0,transparent 50%),var(--bg);min-height:100vh}
+a{color:var(--gold)}
+.slab{font-family:"Alfa Slab One",Rockwell,"Rockwell Extra Bold",Georgia,serif;font-weight:400}
+.mono{font-family:"Special Elite","Courier New",monospace;letter-spacing:.08em;text-transform:uppercase}
+.layout{max-width:1060px;margin:0 auto;padding:28px 22px 60px;display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.layout{grid-template-columns:340px minmax(0,1fr);gap:46px;padding-top:44px}.hero{position:sticky;top:28px;align-self:start}}
+/* hero */
+.hero{text-align:center}
+.polaroid{position:relative;background:var(--cream);color:var(--ink);padding:14px 14px 12px;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--pink);max-width:340px;margin:0 auto 34px;transform:rotate(-1.4deg)}
+.polaroid .no{position:absolute;top:2px;left:16px;font-family:"Special Elite",monospace;font-size:13px}
+.frame{aspect-ratio:1/1;background:#17130f;display:grid;place-items:center;margin-top:16px;overflow:hidden;border:2px solid #3b2d20}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.frame .fallback{display:none;padding:22px;color:var(--gold);font-family:"Alfa Slab One",Georgia,serif;font-size:1.6rem;line-height:1.1}
+.frame .fallback small{display:block;margin-top:10px;font:13px "Special Elite",monospace;letter-spacing:.12em;color:var(--cream)}
+.polaroid h2{margin:10px 0 0;font-size:1.5rem;letter-spacing:.04em}
+.kicker{color:var(--gold);font-size:.95rem;margin:0 0 12px}
+.hero h1{margin:0;font-size:clamp(2.4rem,7vw,3.4rem);line-height:1.02;color:var(--cream);text-shadow:4px 4px 0 var(--pink)}
+.socials{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 14px}
+.socials a{color:var(--cream);text-decoration:none;border:2px solid var(--cream);border-radius:999px;padding:3px 16px;font-weight:700}
+.socials a:hover,.socials a:focus-visible{background:var(--cream);color:var(--ink)}
+#lang{background:none;border:2px solid var(--gold);color:var(--gold);font:700 1rem "Alegreya Sans",sans-serif;padding:4px 16px;border-radius:3px;cursor:pointer}
+/* panels */
+main{display:grid;gap:34px;min-width:0}
+.panel{position:relative;border-radius:6px;padding:26px 24px 28px;color:var(--ink);box-shadow:8px 8px 0 var(--gold);border:2px solid var(--ink)}
+.panel.teal{background:var(--teal);background-image:radial-gradient(rgba(255,255,255,.28) 1.4px,transparent 1.5px);background-size:22px 22px}
+.panel.cream{background:var(--cream);box-shadow:8px 8px 0 var(--teal)}
+.panel.pink{background:var(--pink);box-shadow:8px 8px 0 var(--gold)}
+.panel.dark{background:var(--bg2);color:var(--cream);box-shadow:8px 8px 0 var(--pink);border-color:var(--cream)}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:16px}
+.tag{background:var(--pink);color:#fff;border:2px solid var(--ink);padding:1px 12px;font-size:.85rem}
+.panel.pink .tag{background:var(--ink)}
+.head h2{margin:0;font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.05}
+.panel p{margin:0 0 14px}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:6px 0 10px}
+.card{background:var(--cream);color:var(--ink);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--pink);padding:16px 18px}
+.panel.cream .card{background:#fff}
+.card h3{margin:0 0 4px;font-size:1.15rem;line-height:1.2}
+.card p{margin:0 0 8px;font-size:1rem}
+.price{display:inline-block;background:var(--ink);color:var(--gold);padding:0 10px;font-size:.9rem}
+.btn{display:inline-block;background:var(--ink);color:var(--gold);text-decoration:none;font-family:"Alfa Slab One",Georgia,serif;letter-spacing:.04em;text-transform:uppercase;padding:11px 22px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--pink);margin:6px 10px 6px 0;font-size:.95rem}
+.btn:hover,.btn:focus-visible{transform:translate(-1px,-1px)}
+.panel.dark .btn{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.panel a:not(.btn){color:inherit;font-weight:700}
+footer{max-width:1060px;margin:0 auto;padding:0 22px 56px;color:#cdbfa8;font-size:.95rem}
+footer a{color:var(--gold)}
+footer small{display:block;margin-top:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
 </style>
 </head>
 <body>
-<svg class="bunting" viewBox="0 0 600 46" preserveAspectRatio="none" aria-hidden="true">
- <line x1="0" y1="4" x2="600" y2="4" stroke="#24234a" stroke-width="1.5"/>
- <g id="flags"></g>
-</svg>
-<header class="hero"><div class="wrap">
- <div class="top"><nav aria-label="Principal"><a href="#libros" data-en="Books &amp; kits">Libros y kits</a><a href="#gratis" data-en="Free">Gratis</a><a href="#apps">Apps</a></nav><button id="lang" type="button">English</button></div>
- <h1>Adelita Villa Studio</h1>
- <p class="lead" data-en="Paper, colour and Mexican heritage, made by hand with love.">Papel, color y herencia mexicana, hecho a mano con cariño.</p>
- <ul class="tags"><li data-en="Mexican heritage">Herencia mexicana</li><li>Steampunk</li><li>Lucha libre</li><li data-en="Junk journal ephemera">Efímera para diarios</li></ul>
-</div></header>
+<div class="layout">
+ <header class="hero">
+  <div class="polaroid">
+   <span class="no">Nº 1</span>
+   <div class="frame">
+    <img src="assets/logo.png" alt="Adelita Villa Studio · For the Love of the Culture" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <div class="fallback">Adelita Villa Studio<small>FOR THE LOVE OF THE CULTURE</small></div>
+   </div>
+   <h2 class="slab">LA ARTISTA</h2>
+  </div>
+  <p class="kicker mono">Ephemera · Coloring · Paper Packs</p>
+  <h1 class="slab">Adelita Villa Studio</h1>
+  <nav class="socials" aria-label="Redes"><a href="https://tiktok.com/@adelitavillastudio">TikTok</a><a href="https://www.pinterest.com/adelitavillastudio/">Pinterest</a><a href="mailto:adelitavillastudio@esasmalandras.com" data-en="Email">Correo</a></nav>
+  <button id="lang" type="button">English</button>
+ </header>
 
-<main class="wrap">
-<section id="libros">
- <h2 data-en="Books &amp; paper kits">Libros y kits de papel</h2>
- <p class="sub" data-en="Two series, drawn and designed in the studio. Print them, colour them, glue them into your journal.">Dos series, dibujadas y diseñadas en el estudio. Imprímelas, coloréalas, pégalas en tu diario.</p>
- <div class="grid">
-  <article class="card"><h3>Revolución Mexicana y Steampunk</h3><p data-en="Trains, printing presses, revolutionaries and steam: paper packs, coloring books and a journal.">Trenes, imprentas, revolucionarias y vapor: paquetes de papel, libros para colorear y un diario.</p><span class="price" data-en="from $5.99">desde $5.99</span></article>
-  <article class="card"><h3>Lucha Libre de la vieja escuela</h3><p data-en="Masks, rings and posters in vintage style: paper packs and coloring books.">Máscaras, rings y carteles al estilo vintage: paquetes de papel y libros para colorear.</p><span class="price" data-en="from $7.99">desde $7.99</span></article>
-  <article class="card"><h3 data-en="Bundles">Paquetes combinados</h3><p data-en="Buy a whole series together and save.">Lleva una serie completa y ahorra.</p></article>
- </div>
- <p><a class="go" href="https://beacons.ai/adelitavilla" data-en="Visit the shop">Visitar la tienda</a><a class="go alt" href="https://www.etsy.com/shop/AdelitaVillaStudio" data-en="Find us on Etsy">Encuéntranos en Etsy</a></p>
-</section>
+ <main>
+  <section class="panel teal" id="tienda">
+   <div class="head"><span class="tag mono">Tienda</span><h2 class="slab" data-en="Shop &amp; follow">Tienda y novedades</h2></div>
+   <p data-en="Heritage, steam and lucha libre on paper. Print them, colour them, glue them into your journal.">Herencia, vapor y lucha libre en papel. Imprímelos, coloréalos, pégalos en tu diario.</p>
+   <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Visit the shop">Visitar la tienda</a><a class="btn" href="https://www.etsy.com/shop/AdelitaVillaStudio">Etsy</a>
+  </section>
 
-<section id="gratis">
- <h2 data-en="Free printable posters">Pósters gratis para imprimir</h2>
- <p class="sub" data-en="Join the studio list and get free posters and news about new volumes.">Únete a la lista del estudio y recibe pósters gratis y novedades de cada volumen.</p>
- <a class="go alt" href="https://beacons.ai/adelitavilla#email" data-en="Join the studio list">Unirme a la lista del estudio</a>
-</section>
+  <section class="panel cream" id="paquetes">
+   <div class="head"><span class="tag mono" data-en="Series">Series</span><h2 class="slab" data-en="Two series">Dos series</h2></div>
+   <div class="cards">
+    <article class="card"><h3>Revolución Mexicana y Steampunk</h3><p data-en="Trains, printing presses, revolutionaries and steam: paper packs, coloring books and a journal.">Trenes, imprentas, revolucionarias y vapor: paquetes de papel, libros para colorear y un diario.</p><span class="price mono" data-en="from $5.99">desde $5.99</span></article>
+    <article class="card"><h3>Lucha Libre · Old School</h3><p data-en="Masks, rings and posters in vintage style: paper packs and coloring books.">Máscaras, rings y carteles al estilo vintage: paquetes de papel y libros para colorear.</p><span class="price mono" data-en="from $7.99">desde $7.99</span></article>
+   </div>
+  </section>
 
-<section id="apps" class="apps">
- <h2>Apps</h2>
- <div class="grid">
-  <article class="card"><h3>Númina</h3><p data-en="Numerology, astrology and lunar cycles in Spanish. Your story, written in you.">Numerología, astrología y ciclos lunares en español. Tu historia, escrita en ti.</p><a href="https://numina-lunar-compass.lovable.app" data-en="Open Númina">Abrir Númina</a></article>
-  <article class="card"><h3>Pincel</h3><p data-en="Turn any picture into a printable coloring page.">Convierte cualquier imagen en una página para colorear lista para imprimir.</p><a href="https://little-lines-coloring-world.lovable.app" data-en="Open Pincel">Abrir Pincel</a></article>
- </div>
-</section>
+  <section class="panel pink" id="diario">
+   <div class="head"><span class="tag mono">Diario</span><h2 class="slab">Journal</h2></div>
+   <p data-en="Vol. 7: “On the Road to Puebla”, a junk journal for travelling through the Revolution.">Vol. 7: «On the Road to Puebla», un diario para viajar por la Revolución.</p>
+   <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the journal">Conseguir el diario</a>
+  </section>
 
-<section id="siguenos">
- <h2 data-en="Follow the studio">Sigue al estudio</h2>
- <p class="social"><a href="https://tiktok.com/@adelitavillastudio">TikTok</a><a href="https://www.pinterest.com/adelitavillastudio/">Pinterest</a><a href="https://www.etsy.com/shop/AdelitaVillaStudio">Etsy</a></p>
-</section>
-</main>
+  <section class="panel cream" id="gratis">
+   <div class="head"><span class="tag mono" data-en="Free">Gratis</span><h2 class="slab" data-en="Free printable posters">Pósters para imprimir</h2></div>
+   <p data-en="Revolutionary railways, the printing press, the town market, lucha libre and more, free to download.">Ferrocarriles revolucionarios, la imprenta, el mercado del pueblo, la lucha libre y más, gratis para descargar.</p>
+   <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the posters">Descargar pósters</a>
+  </section>
 
-<footer class="wrap">
+  <section class="panel dark" id="correo">
+   <div class="head"><span class="tag mono">Correo</span><h2 class="slab" data-en="Join the studio list">Únete a la lista del estudio</h2></div>
+   <p data-en="New volumes, free posters and studio news. No spam.">Nuevos volúmenes, pósters gratis y novedades del estudio. Sin spam.</p>
+   <a class="btn" href="https://beacons.ai/adelitavilla#email" data-en="Subscribe">Suscribirme</a>
+  </section>
+
+  <section class="panel teal" id="apps">
+   <div class="head"><span class="tag mono">Apps</span><h2 class="slab" data-en="From the same studio">Del mismo estudio</h2></div>
+   <div class="cards">
+    <article class="card"><h3>Númina</h3><p data-en="Numerology, astrology and lunar cycles in Spanish. Your story, written in you.">Numerología, astrología y ciclos lunares en español. Tu historia, escrita en ti.</p><a href="https://numina-lunar-compass.lovable.app" data-en="Open Númina">Abrir Númina</a></article>
+    <article class="card"><h3>Pincel</h3><p data-en="Turn any picture into a printable coloring page.">Convierte cualquier imagen en una página para colorear lista para imprimir.</p><a href="https://little-lines-coloring-world.lovable.app" data-en="Open Pincel">Abrir Pincel</a></article>
+   </div>
+  </section>
+ </main>
+</div>
+
+<footer>
  <p><span data-en="Questions or custom orders? Write to us:">¿Preguntas o pedidos personalizados? Escríbenos:</span> <a href="mailto:adelitavillastudio@esasmalandras.com">adelitavillastudio@esasmalandras.com</a></p>
- <small data-en="Handmade with love. Some artwork is made with the help of digital tools and is always reviewed by hand.">Hecho a mano con cariño. Parte de las ilustraciones se hace con ayuda de herramientas digitales y siempre se revisa a mano.</small>
- <small><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/support.html">Support</a> <span data-en="(Pincel)">(Pincel)</span></small>
+ <small class="mono">Hecho a mano ✺ con cariño</small>
+ <small data-en="Some artwork is made with the help of digital tools and is always reviewed by hand.">Parte de las ilustraciones se hace con ayuda de herramientas digitales y siempre se revisa a mano.</small>
+ <small>Pincel: <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/support.html">Support</a></small>
 </footer>
-
 <script>
 (function(){
- var g=document.getElementById('flags'),colors=['#c4145a','#f2a71b','#0f6e6a','#24234a'];
- for(var i=0;i<20;i++){var x=i*30;g.insertAdjacentHTML('beforeend','<path d="M'+(x+2)+' 4h26v26l-3-4-3 4-3-4-3 4-3-4-3 4-3-4-3 4-2-4z" fill="'+colors[i%4]+'"/><circle cx="'+(x+15)+'" cy="14" r="3" fill="#fbf6ec"/>');}
  var b=document.getElementById('lang'),els=[].slice.call(document.querySelectorAll('[data-en]'));
  els.forEach(function(e){e.dataset.es=e.innerHTML});
  b.onclick=function(){var l=document.documentElement.lang==='es'?'en':'es';document.documentElement.lang=l;els.forEach(function(e){e.innerHTML=e.dataset[l]||e.innerHTML});b.textContent=l==='es'?'English':'Español'};
