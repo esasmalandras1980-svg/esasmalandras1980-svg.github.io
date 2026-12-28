@@ -9,7 +9,7 @@
 <meta property="og:description" content="Efímera, libros para colorear y paquetes de papel con herencia mexicana, steampunk y lucha libre.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://esasmalandras.com/">
-<meta property="og:image" content="https://esasmalandras.com/assets/logo.png">
+<meta property="og:image" content="https://esasmalandras.com/assets/logo.jpg">
 <meta name="theme-color" content="#7a1f3d">
 <link rel="canonical" href="https://esasmalandras.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -62,6 +62,15 @@ main{display:grid;gap:34px;min-width:0}
 .btn:hover,.btn:focus-visible{transform:translate(-1px,-1px)}
 .panel.dark .btn{background:var(--gold);color:var(--burgD);border-color:var(--gold)}
 .panel a:not(.btn){color:inherit;font-weight:700}.panel.dark a:not(.btn){color:var(--gold)}
+.shelf{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr));margin:8px 0 14px}
+.shelf figure{margin:0}
+.shelf img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--pink);background:#17130f}
+.shelf figcaption{font-size:.82rem;margin-top:8px;line-height:1.25;text-align:center}
+.panel.pink .shelf img{box-shadow:5px 5px 0 var(--gold)}
+.panel.teal .shelf img{box-shadow:5px 5px 0 var(--burg)}
+.shelf.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:600px){.shelf.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.shelf.posters img{background:#fff;aspect-ratio:2/3;object-fit:contain}
 footer{max-width:1060px;margin:0 auto;padding:30px 22px 56px;color:var(--burg);font-size:.95rem}
 footer a{color:var(--tealD)}
 .talavera{height:34px;margin:0 auto;max-width:1016px;background:
@@ -80,7 +89,7 @@ footer small{display:block;margin-top:8px}
   <div class="polaroid">
    <span class="no">Nº 1</span>
    <div class="frame">
-    <img src="assets/logo.png" alt="Adelita Villa Studio · For the Love of the Culture" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <img src="assets/logo.jpg" alt="Adelita Villa Studio · For the Love of the Culture" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
     <div class="fallback">Adelita Villa Studio<small>FOR THE LOVE OF THE CULTURE</small></div>
    </div>
    <h2 class="slab">LA ARTISTA</h2>
@@ -100,21 +109,46 @@ footer small{display:block;margin-top:8px}
 
   <section class="panel cream" id="paquetes">
    <div class="head"><span class="tag mono" data-en="Series">Series</span><h2 class="slab" data-en="Two series">Dos series</h2></div>
-   <div class="cards">
-    <article class="card"><h3>Revolución Mexicana y Steampunk</h3><p data-en="Trains, printing presses, revolutionaries and steam: paper packs, coloring books and a journal.">Trenes, imprentas, revolucionarias y vapor: paquetes de papel, libros para colorear y un diario.</p><span class="price mono" data-en="from $5.99">desde $5.99</span></article>
-    <article class="card"><h3>Lucha Libre · Old School</h3><p data-en="Masks, rings and posters in vintage style: paper packs and coloring books.">Máscaras, rings y carteles al estilo vintage: paquetes de papel y libros para colorear.</p><span class="price mono" data-en="from $7.99">desde $7.99</span></article>
+   <h3 class="slab" style="margin:6px 0 2px;font-size:1.2rem">Revolución Mexicana y Steampunk</h3>
+   <p data-en="Trains, printing presses, revolutionaries and steam: paper packs, coloring books and a journal. 7 volumes." style="margin-bottom:6px">Trenes, imprentas, revolucionarias y vapor: paquetes de papel, libros para colorear y un diario. 7 volúmenes.</p>
+   <div class="shelf">
+    <figure><img src="assets/revolucion-v1.jpg" alt="Portada Mexican Revolution &amp; Steampunk Ephemera Vol. 1" loading="lazy"><figcaption class="mono">Vol. 1</figcaption></figure>
+    <figure><img src="assets/revolucion-v4.jpg" alt="Portada Mexican Revolution &amp; Steampunk Ephemera Vol. 4" loading="lazy"><figcaption class="mono">Vol. 4</figcaption></figure>
+    <figure><img src="assets/diario-v7.jpg" alt="Portada Mexican Revolution &amp; Steampunk Journal Vol. 7, Road to Puebla" loading="lazy"><figcaption class="mono" data-en="Journal · Vol. 7">Diario · Vol. 7</figcaption></figure>
    </div>
+   <span class="price mono" data-en="from $5.99">desde $5.99</span>
+   <h3 class="slab" style="margin:22px 0 2px;font-size:1.2rem">Lucha Libre · Old School</h3>
+   <p data-en="Masks, rings and posters in vintage style: paper packs and coloring books. 6 volumes." style="margin-bottom:6px">Máscaras, rings y carteles al estilo vintage: paquetes de papel y libros para colorear. 6 volúmenes.</p>
+   <div class="shelf">
+    <figure><img src="assets/lucha-papel-v1.jpg" alt="Portada Old School Lucha Libre Paper Pack Vol. 1" loading="lazy"><figcaption class="mono" data-en="Paper Pack · Vol. 1">Paquete de papel · Vol. 1</figcaption></figure>
+    <figure><img src="assets/lucha-papel-v3.jpg" alt="Portada Old School Lucha Libre Paper Pack Vol. 3" loading="lazy"><figcaption class="mono" data-en="Paper Pack · Vol. 3">Paquete de papel · Vol. 3</figcaption></figure>
+    <figure><img src="assets/lucha-color-v5.jpg" alt="Portada Old School Lucha Libre Coloring Book Vol. 5" loading="lazy"><figcaption class="mono" data-en="Coloring Book · Vol. 5">Para colorear · Vol. 5</figcaption></figure>
+   </div>
+   <span class="price mono" data-en="from $7.99">desde $7.99</span>
+   <p style="margin:14px 0 0"><a class="btn" href="https://beacons.ai/adelitavilla" data-en="See every volume">Ver todos los volúmenes</a></p>
   </section>
 
   <section class="panel pink" id="diario">
    <div class="head"><span class="tag mono">Diario</span><h2 class="slab">Journal</h2></div>
    <p data-en="Vol. 7: “On the Road to Puebla”, a junk journal for travelling through the Revolution.">Vol. 7: «On the Road to Puebla», un diario para viajar por la Revolución.</p>
+   <div class="shelf four">
+    <figure><img src="assets/muestra-1.jpg" alt="Página de muestra: Zapatistas" loading="lazy"><figcaption class="mono" data-en="Sample page">Página de muestra</figcaption></figure>
+    <figure><img src="assets/muestra-2.jpg" alt="Página de muestra: etiquetas y bolsillos" loading="lazy"><figcaption class="mono" data-en="Sample page">Página de muestra</figcaption></figure>
+    <figure><img src="assets/muestra-3.jpg" alt="Página de muestra: retratos" loading="lazy"><figcaption class="mono" data-en="Sample page">Página de muestra</figcaption></figure>
+    <figure><img src="assets/muestra-4.jpg" alt="Página de muestra: etiquetas con retratos" loading="lazy"><figcaption class="mono" data-en="Sample page">Página de muestra</figcaption></figure>
+   </div>
+   <p class="mono" style="font-size:.8rem" data-en="Sample pages from Ephemera Vols. 1 and 2, low-resolution previews. The full sheets print at full size.">Páginas de muestra de Ephemera Vols. 1 y 2, en baja resolución. Las hojas completas se imprimen a tamaño completo.</p>
    <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the journal">Conseguir el diario</a>
   </section>
 
   <section class="panel cream" id="gratis">
    <div class="head"><span class="tag mono" data-en="Free">Gratis</span><h2 class="slab" data-en="Free printable posters">Pósters para imprimir</h2></div>
    <p data-en="Revolutionary railways, the printing press, the town market, lucha libre and more, free to download.">Ferrocarriles revolucionarios, la imprenta, el mercado del pueblo, la lucha libre y más, gratis para descargar.</p>
+   <div class="shelf posters">
+    <figure><img src="assets/poster-lucha.jpg" alt="Póster para colorear: La Lucha" loading="lazy"><figcaption class="mono">La Lucha</figcaption></figure>
+    <figure><img src="assets/poster-mascara.jpg" alt="Póster para colorear: La Máscara" loading="lazy"><figcaption class="mono">La Máscara</figcaption></figure>
+    <figure><img src="assets/poster-lucha-libre.jpg" alt="Póster para colorear: Lucha Libre" loading="lazy"><figcaption class="mono">Lucha Libre</figcaption></figure>
+   </div>
    <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the posters">Descargar pósters</a>
   </section>
 
