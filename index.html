@@ -73,6 +73,9 @@ main{display:grid;gap:34px;min-width:0}
 .shelf.four{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:600px){.shelf.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .shelf.posters img{background:#fff;aspect-ratio:2/3;object-fit:contain}
+.shelf.posters.wide{grid-template-columns:1fr}
+.shelf.posters.wide img{aspect-ratio:4/3}
+@media(min-width:600px){.shelf.posters.wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
 footer{max-width:1060px;margin:0 auto;padding:30px 22px 56px;color:var(--burg);font-size:.95rem}
 footer a{color:var(--tealD)}
 .talavera{height:34px;margin:0 auto;max-width:1016px;background:
@@ -182,6 +185,11 @@ footer small{display:block;margin-top:8px}
     <figure><img src="assets/poster-mascara.jpg" alt="Póster para colorear: La Máscara" loading="lazy"><figcaption class="mono">La Máscara</figcaption></figure>
     <figure><img src="assets/poster-lucha-libre.jpg" alt="Póster para colorear: Lucha Libre" loading="lazy"><figcaption class="mono">Lucha Libre</figcaption></figure>
    </div>
+   <div class="shelf posters wide">
+    <figure><img src="assets/poster-railways.jpg" alt="Póster para colorear: Revolutionary Railways" loading="lazy"><figcaption class="mono">Revolutionary Railways</figcaption></figure>
+    <figure><img src="assets/poster-train.jpg" alt="Póster para colorear: The Train and the Revolution" loading="lazy"><figcaption class="mono">The Train and the Revolution</figcaption></figure>
+    <figure><img src="assets/poster-horses.jpg" alt="Póster para colorear: Revolutionaries, Horses and Steam" loading="lazy"><figcaption class="mono">Revolutionaries, Horses and Steam</figcaption></figure>
+   </div>
    <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the posters">Descargar pósters</a>
   </section>
 
@@ -203,6 +211,11 @@ footer small{display:block;margin-top:8px}
     <figure><img src="assets/pincel-guia.jpg" alt="Página para colorear: La Guía" loading="lazy"><figcaption class="mono">La Guía</figcaption></figure>
     <figure><img src="assets/pincel-sacerdotisa.jpg" alt="Página para colorear: sacerdotisa con pirámide" loading="lazy"><figcaption class="mono">La Sacerdotisa</figcaption></figure>
    </div>
+  </section>
+  <section class="panel cream" id="autora">
+   <div class="head"><span class="tag mono" data-en="About">Sobre mí</span><h2 class="slab" data-en="About the author">Sobre la autora</h2></div>
+   <p data-en="I’m Adelita Villa, the creator behind Adelita’s Studios. I live between two languages and two countries, and I love paper: paper packs for scrapbooking and junk journals, coloring books and journals inspired by the Mexican Revolution and old-school lucha libre.">Soy Adelita Villa, la creadora detrás de Adelita’s Studios. Vivo entre dos idiomas y dos países, y me encanta el papel: paquetes de papel para scrapbooking y junk journals, libros para colorear y diarios inspirados en la Revolución Mexicana y en la lucha libre de antes.</p>
+   <p data-en="I also build two small apps, Númina and Pincel. Some of the artwork is made with the help of digital tools, and I always review it by hand before it reaches you.">También hago dos apps pequeñas, Númina y Pincel. Parte del arte se hace con ayuda de herramientas digitales y siempre lo reviso a mano antes de que llegue a tus manos.</p>
   </section>
  </main>
 </div>
