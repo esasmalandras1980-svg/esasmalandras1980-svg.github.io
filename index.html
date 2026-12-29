@@ -62,6 +62,7 @@ main{display:grid;gap:34px;min-width:0}
 .btn:hover,.btn:focus-visible{transform:translate(-1px,-1px)}
 .panel.dark .btn{background:var(--gold);color:var(--burgD);border-color:var(--gold)}
 .panel a:not(.btn){color:inherit;font-weight:700}.panel.dark a:not(.btn){color:var(--gold)}
+.card .logo{display:block;width:72px;height:72px;border-radius:16px;border:2px solid var(--ink);margin:0 0 10px}
 .shelf{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr));margin:8px 0 14px}
 .shelf figure{margin:0}
 .shelf img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--pink);background:#17130f}
@@ -209,8 +210,8 @@ footer small{display:block;margin-top:8px}
   <section class="panel teal" id="apps">
    <div class="head"><span class="tag mono">Apps</span><h2 class="slab" data-en="From the same studio">Del mismo estudio</h2></div>
    <div class="cards">
-    <article class="card"><h3>Númina</h3><p data-en="Numerology, astrology and lunar cycles in Spanish. Your story, written in you.">Numerología, astrología y ciclos lunares en español. Tu historia, escrita en ti.</p><a href="https://numina-lunar-compass.lovable.app" data-en="Open Númina">Abrir Númina</a></article>
-    <article class="card"><h3>Pincel</h3><p data-en="Turn any picture into a printable coloring page.">Convierte cualquier imagen en una página para colorear lista para imprimir.</p><a href="https://little-lines-coloring-world.lovable.app" data-en="Open Pincel">Abrir Pincel</a></article>
+    <article class="card"><img class="logo" src="assets/logo-numina.jpg" alt="Logo de Númina" width="72" height="72" loading="lazy"><h3>Númina</h3><p data-en="Numerology, astrology and lunar cycles in Spanish. Your story, written in you.">Numerología, astrología y ciclos lunares en español. Tu historia, escrita en ti.</p><a href="https://numina-lunar-compass.lovable.app" data-en="Open Númina">Abrir Númina</a></article>
+    <article class="card"><img class="logo" src="assets/logo-pincel.jpg" alt="Logo de Pincel" width="72" height="72" loading="lazy"><h3>Pincel</h3><p data-en="Turn any picture into a printable coloring page.">Convierte cualquier imagen en una página para colorear lista para imprimir.</p><a href="https://little-lines-coloring-world.lovable.app" data-en="Open Pincel">Abrir Pincel</a></article>
    </div>
    <p style="margin-top:18px" data-en="Coloring pages made with Pincel:">Páginas para colorear hechas con Pincel:</p>
    <div class="shelf">
