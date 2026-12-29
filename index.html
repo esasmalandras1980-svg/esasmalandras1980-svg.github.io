@@ -62,6 +62,7 @@ main{display:grid;gap:34px;min-width:0}
 .btn:hover,.btn:focus-visible{transform:translate(-1px,-1px)}
 .panel.dark .btn{background:var(--gold);color:var(--burgD);border-color:var(--gold)}
 .panel a:not(.btn){color:inherit;font-weight:700}.panel.dark a:not(.btn){color:var(--gold)}
+.card .logo{display:block;width:72px;height:72px;border-radius:16px;border:2px solid var(--ink);margin:0 0 10px}
 .shelf{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr));margin:8px 0 14px}
 .shelf figure{margin:0}
 .shelf img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--pink);background:#17130f}
@@ -73,6 +74,9 @@ main{display:grid;gap:34px;min-width:0}
 .shelf.four{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:600px){.shelf.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .shelf.posters img{background:#fff;aspect-ratio:2/3;object-fit:contain}
+.shelf.posters.wide{grid-template-columns:1fr}
+.shelf.posters.wide img{aspect-ratio:4/3}
+@media(min-width:600px){.shelf.posters.wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
 footer{max-width:1060px;margin:0 auto;padding:30px 22px 56px;color:var(--burg);font-size:.95rem}
 footer a{color:var(--tealD)}
 .talavera{height:34px;margin:0 auto;max-width:1016px;background:
@@ -116,20 +120,27 @@ footer small{display:block;margin-top:8px}
    <div class="shelf covers"><figure><img src="assets/revolucion-v1.jpg" alt="Portada Ephemera Vol. 1" loading="lazy"><figcaption class="mono">Ephemera Vol. 1</figcaption></figure><figure><img src="assets/revolucion-v2.jpg" alt="Portada Ephemera Vol. 2" loading="lazy"><figcaption class="mono">Ephemera Vol. 2</figcaption></figure><figure><img src="assets/revolucion-v3.jpg" alt="Portada Ephemera Vol. 3" loading="lazy"><figcaption class="mono">Ephemera Vol. 3</figcaption></figure><figure><img src="assets/revolucion-v4.jpg" alt="Portada Ephemera Vol. 4" loading="lazy"><figcaption class="mono">Ephemera Vol. 4</figcaption></figure><figure><img src="assets/revolucion-v5.jpg" alt="Portada Coloring Book Vol. 5" loading="lazy"><figcaption class="mono">Coloring Book Vol. 5</figcaption></figure><figure><img src="assets/revolucion-v6.jpg" alt="Portada Coloring Book Vol. 6" loading="lazy"><figcaption class="mono">Coloring Book Vol. 6</figcaption></figure><figure><img src="assets/diario-v7.jpg" alt="Portada Journal Vol. 7, Road to Puebla" loading="lazy"><figcaption class="mono">Journal Vol. 7</figcaption></figure></div>
    <span class="price mono" data-en="from $5.99">desde $5.99</span>
    <h3 class="slab" style="margin:22px 0 2px;font-size:1.2rem">Lucha Libre · Old School</h3>
-   <p data-en="Masks, rings and posters in vintage style: paper packs and coloring books. 6 volumes." style="margin-bottom:6px">Máscaras, rings y carteles al estilo vintage: paquetes de papel y libros para colorear. 6 volúmenes.</p>
-   <div class="shelf covers"><figure><img src="assets/lucha-papel-v1.jpg" alt="Portada Paper Pack Vol. 1" loading="lazy"><figcaption class="mono">Paper Pack Vol. 1</figcaption></figure><figure><img src="assets/lucha-papel-v2.jpg" alt="Portada Paper Pack Vol. 2" loading="lazy"><figcaption class="mono">Paper Pack Vol. 2</figcaption></figure><figure><img src="assets/lucha-papel-v3.jpg" alt="Portada Paper Pack Vol. 3" loading="lazy"><figcaption class="mono">Paper Pack Vol. 3</figcaption></figure><figure><img src="assets/lucha-papel-v4.jpg" alt="Portada Paper Pack Vol. 4" loading="lazy"><figcaption class="mono">Paper Pack Vol. 4</figcaption></figure><figure><img src="assets/lucha-color-v5.jpg" alt="Portada Coloring Book Vol. 5" loading="lazy"><figcaption class="mono">Coloring Book Vol. 5</figcaption></figure><figure><img src="assets/lucha-color-v6.jpg" alt="Portada Coloring Book Vol. 6" loading="lazy"><figcaption class="mono">Coloring Book Vol. 6</figcaption></figure></div>
+   <p data-en="Masks, rings and posters in vintage style: paper packs, coloring books and a journal. 7 volumes." style="margin-bottom:6px">Máscaras, rings y carteles al estilo vintage: paquetes de papel, libros para colorear y un diario. 7 volúmenes.</p>
+   <div class="shelf covers"><figure><img src="assets/lucha-papel-v1.jpg" alt="Portada Paper Pack Vol. 1" loading="lazy"><figcaption class="mono">Paper Pack Vol. 1</figcaption></figure><figure><img src="assets/lucha-papel-v2.jpg" alt="Portada Paper Pack Vol. 2" loading="lazy"><figcaption class="mono">Paper Pack Vol. 2</figcaption></figure><figure><img src="assets/lucha-papel-v3.jpg" alt="Portada Paper Pack Vol. 3" loading="lazy"><figcaption class="mono">Paper Pack Vol. 3</figcaption></figure><figure><img src="assets/lucha-papel-v4.jpg" alt="Portada Paper Pack Vol. 4" loading="lazy"><figcaption class="mono">Paper Pack Vol. 4</figcaption></figure><figure><img src="assets/lucha-color-v5.jpg" alt="Portada Coloring Book Vol. 5" loading="lazy"><figcaption class="mono">Coloring Book Vol. 5</figcaption></figure><figure><img src="assets/lucha-color-v6.jpg" alt="Portada Coloring Book Vol. 6" loading="lazy"><figcaption class="mono">Coloring Book Vol. 6</figcaption></figure><figure><img src="assets/lucha-diario-v7.jpg" alt="Portada Ephemera Journal Vol. 7, Old School Lucha Libre" loading="lazy"><figcaption class="mono">Ephemera Journal Vol. 7</figcaption></figure></div>
    <span class="price mono" data-en="from $7.99">desde $7.99</span>
    <p style="margin:14px 0 0"><a class="btn" href="https://beacons.ai/adelitavilla" data-en="Shop every volume">Comprar todos los volúmenes</a></p>
   </section>
 
   <section class="panel pink" id="diario">
-   <div class="head"><span class="tag mono">Diario</span><h2 class="slab">Journal</h2></div>
-   <p data-en="Vol. 7: “On the Road to Puebla”, a junk journal for travelling through the Revolution. Sample pages:">Vol. 7: «On the Road to Puebla», un diario para viajar por la Revolución. Páginas de muestra:</p>
+   <div class="head"><span class="tag mono">Diario</span><h2 class="slab">Journals</h2></div>
+   <h3 class="slab" style="margin:6px 0 2px;font-size:1.05rem">Revolución · Vol. 7</h3>
+   <p data-en="“On the Road to Puebla”, a junk journal for travelling through the Revolution. Sample pages:">«On the Road to Puebla», un diario para viajar por la Revolución. Páginas de muestra:</p>
    <div class="shelf four">
-    <figure><img src="assets/diario-v7-a.jpg" alt="Journal Vol. 7, página de muestra" loading="lazy"><figcaption class="mono" data-en="Journal Vol. 7">Journal Vol. 7</figcaption></figure>
-    <figure><img src="assets/diario-v7-b.jpg" alt="Journal Vol. 7, página de muestra" loading="lazy"><figcaption class="mono" data-en="Journal Vol. 7">Journal Vol. 7</figcaption></figure>
+    <figure><img src="assets/diario-v7-a.jpg" alt="Journal Vol. 7 Revolución, página de muestra" loading="lazy"><figcaption class="mono">Journal Vol. 7</figcaption></figure>
+    <figure><img src="assets/diario-v7-b.jpg" alt="Journal Vol. 7 Revolución, página de muestra" loading="lazy"><figcaption class="mono">Journal Vol. 7</figcaption></figure>
    </div>
-   <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the journal">Conseguir el diario</a>
+   <h3 class="slab" style="margin:20px 0 2px;font-size:1.05rem">Lucha Libre · Vol. 7</h3>
+   <p data-en="“Ephemera Journal”, ringside notes from old-school lucha libre. Sample pages:">«Ephemera Journal», notas de ringside de la lucha libre de antes. Páginas de muestra:</p>
+   <div class="shelf four">
+    <figure><img src="assets/lucha-diario-p1.jpg" alt="Ephemera Journal Vol. 7 Lucha Libre, página de muestra" loading="lazy"><figcaption class="mono">Ephemera Journal Vol. 7</figcaption></figure>
+    <figure><img src="assets/lucha-diario-p2.jpg" alt="Ephemera Journal Vol. 7 Lucha Libre, página de muestra" loading="lazy"><figcaption class="mono">Ephemera Journal Vol. 7</figcaption></figure>
+   </div>
+   <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the journals">Conseguir los diarios</a>
   </section>
 
   <section class="panel teal" id="vistazo">
@@ -182,6 +193,11 @@ footer small{display:block;margin-top:8px}
     <figure><img src="assets/poster-mascara.jpg" alt="Póster para colorear: La Máscara" loading="lazy"><figcaption class="mono">La Máscara</figcaption></figure>
     <figure><img src="assets/poster-lucha-libre.jpg" alt="Póster para colorear: Lucha Libre" loading="lazy"><figcaption class="mono">Lucha Libre</figcaption></figure>
    </div>
+   <div class="shelf posters wide">
+    <figure><img src="assets/poster-railways.jpg" alt="Póster para colorear: Revolutionary Railways" loading="lazy"><figcaption class="mono">Revolutionary Railways</figcaption></figure>
+    <figure><img src="assets/poster-train.jpg" alt="Póster para colorear: The Train and the Revolution" loading="lazy"><figcaption class="mono">The Train and the Revolution</figcaption></figure>
+    <figure><img src="assets/poster-horses.jpg" alt="Póster para colorear: Revolutionaries, Horses and Steam" loading="lazy"><figcaption class="mono">Revolutionaries, Horses and Steam</figcaption></figure>
+   </div>
    <a class="btn" href="https://beacons.ai/adelitavilla" data-en="Get the posters">Descargar pósters</a>
   </section>
 
@@ -194,8 +210,8 @@ footer small{display:block;margin-top:8px}
   <section class="panel teal" id="apps">
    <div class="head"><span class="tag mono">Apps</span><h2 class="slab" data-en="From the same studio">Del mismo estudio</h2></div>
    <div class="cards">
-    <article class="card"><h3>Númina</h3><p data-en="Numerology, astrology and lunar cycles in Spanish. Your story, written in you.">Numerología, astrología y ciclos lunares en español. Tu historia, escrita en ti.</p><a href="https://numina-lunar-compass.lovable.app" data-en="Open Númina">Abrir Númina</a></article>
-    <article class="card"><h3>Pincel</h3><p data-en="Turn any picture into a printable coloring page.">Convierte cualquier imagen en una página para colorear lista para imprimir.</p><a href="https://little-lines-coloring-world.lovable.app" data-en="Open Pincel">Abrir Pincel</a></article>
+    <article class="card"><img class="logo" src="assets/logo-numina.jpg" alt="Logo de Númina" width="72" height="72" loading="lazy"><h3>Númina</h3><p data-en="Numerology, astrology and lunar cycles in Spanish. Your story, written in you.">Numerología, astrología y ciclos lunares en español. Tu historia, escrita en ti.</p><a href="https://numina-lunar-compass.lovable.app" data-en="Open Númina">Abrir Númina</a></article>
+    <article class="card"><img class="logo" src="assets/logo-pincel.jpg" alt="Logo de Pincel" width="72" height="72" loading="lazy"><h3>Pincel</h3><p data-en="Turn any picture into a printable coloring page.">Convierte cualquier imagen en una página para colorear lista para imprimir.</p><a href="https://little-lines-coloring-world.lovable.app" data-en="Open Pincel">Abrir Pincel</a></article>
    </div>
    <p style="margin-top:18px" data-en="Coloring pages made with Pincel:">Páginas para colorear hechas con Pincel:</p>
    <div class="shelf">
@@ -203,6 +219,12 @@ footer small{display:block;margin-top:8px}
     <figure><img src="assets/pincel-guia.jpg" alt="Página para colorear: La Guía" loading="lazy"><figcaption class="mono">La Guía</figcaption></figure>
     <figure><img src="assets/pincel-sacerdotisa.jpg" alt="Página para colorear: sacerdotisa con pirámide" loading="lazy"><figcaption class="mono">La Sacerdotisa</figcaption></figure>
    </div>
+  </section>
+  <section class="panel cream" id="autora">
+   <div class="head"><span class="tag mono" data-en="About">Sobre mí</span><h2 class="slab" data-en="About the author">Sobre la autora</h2></div>
+   <p data-en="Welcome to Adelita Villa Studio! I’m a mixed-media artist and lifelong paper crafter, creating original printable ephemera, junk journal collage sheets, intricate adult coloring pages and matching journals across themed collections rooted in my Mexican heritage: the Mexican Revolution and vintage steampunk railroads, Day of the Dead, La Santa Muerte, Lucha Libre, Lotería, Mexican embroidery, Talavera ceramics, ancient sites and the vibrant indigenous botanicals of Mexico.">¡Bienvenidos a Adelita Villa Studio! Soy artista de técnica mixta y artesana del papel de toda la vida. Creo ephemera imprimible original, hojas de collage para junk journals, intrincadas páginas para colorear para adultos y diarios a juego, en colecciones temáticas con raíces en mi herencia mexicana: la Revolución Mexicana y los ferrocarriles steampunk vintage, el Día de los Muertos, La Santa Muerte, la Lucha Libre, la Lotería, el bordado mexicano, la talavera, los sitios antiguos y la vibrante botánica indígena de México.</p>
+   <p data-en="Every collection works as a mix-and-match set, with color-coordinated backs that vary in each volume, plus cut-out and fold-ready pockets, labels and tags for your scrapbooking and journaling spreads. Patterns and color themes repeat across each series, so every project comes together easily. All coloring books are single-sided, so nothing bleeds through, and each includes a swatch-testing page. The fine-lined designs leave endless room for shading and highlights.">Cada colección funciona como un set para combinar, con reversos de colores coordinados que cambian en cada volumen, y además bolsillos, etiquetas y tags listos para recortar y doblar en tus páginas de scrapbooking y journaling. Los patrones y los colores se repiten a lo largo de cada serie, así que todo se combina fácilmente. Todos los libros para colorear son de una sola cara, para que nada se traspase, y cada uno trae una página para probar tus colores. Las líneas finas dejan infinito espacio para sombras y luces.</p>
+   <p data-en="Everything is designed to spark your creativity, whether you’re building handmade junk journals, layering fussy-cut pockets and antique labels, or relaxing with colored pencils, gel pens and markers. There are no rules in art: try something bold, have fun and enjoy your crafting. Thank you for supporting an independent artist!">Todo está pensado para despertar tu creatividad, ya sea armando junk journals a mano, combinando bolsillos recortados y etiquetas antiguas, o relajándote con lápices de colores, plumas de gel y marcadores. En el arte no hay reglas: atrévete a probar algo audaz, diviértete y disfruta tus manualidades. ¡Gracias por apoyar a una artista independiente!</p>
   </section>
  </main>
 </div>
